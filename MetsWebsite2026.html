@@ -244,7 +244,7 @@ form.sent .fok{display:block}
         <div><b>Stand</b><span>Hall 3 &middot; Stand 03.123</span></div>
       </div>
       <div class="cta">
-        <a class="btn btn-f js-book" href="mailto:marinecookers@gmail.com?subject=Meeting%20at%20METSTRADE%202026%20-%20Stand%2003.123">Book a meeting</a>
+        <a class="btn btn-f js-book" href="mailto:info@marinecookers.com?subject=Meeting%20at%20METSTRADE%202026%20-%20Stand%2003.123">Book a meeting</a>
       </div>
     </div>
   </div>
@@ -387,7 +387,7 @@ form.sent .fok{display:block}
     <p class="tx rv">METSTRADE is a trade show for professionals of the leisure marine industry. Write to us to book a time at the stand: we will be glad to show you the new prototypes.</p>
     <p class="map rv">Tuesday 17 and Wednesday 18 November, 10:00 &ndash; 18:00 &middot; Thursday 19 November, 10:00 &ndash; 17:00<br>RAI Amsterdam, Europaplein 24, 1078 GZ Amsterdam, The Netherlands</p>
     <div class="cta rv">
-      <a class="btn btn-f js-book" href="mailto:marinecookers@gmail.com?subject=Meeting%20at%20METSTRADE%202026%20-%20Stand%2003.123">Book a meeting</a>
+      <a class="btn btn-f js-book" href="mailto:info@marinecookers.com?subject=Meeting%20at%20METSTRADE%202026%20-%20Stand%2003.123">Book a meeting</a>
       <a class="btn" href="https://www.techimpex.tv/?lang=en">Main website</a>
     </div>
   </div>
@@ -450,7 +450,7 @@ form.sent .fok{display:block}
         <input type="hidden" name="messaggio" value="">
         <p class="ferr">Please choose day and time and fill in name and email.</p>
         <button class="fgo" type="submit">Send request</button>
-        <p class="fnote">Used only to answer you &middot; <a href="https://www.techimpex.tv/privacy-policy?lang=en">Privacy Policy</a> &middot; or write to <a href="mailto:marinecookers@gmail.com">marinecookers@gmail.com</a></p>
+        <p class="fnote">Used to answer you and prepare a quotation &middot; <a href="https://www.techimpex.tv/privacy-policy?lang=en">Privacy Policy</a> &middot; or write to <a href="mailto:info@marinecookers.com">info@marinecookers.com</a></p>
       </div>
       <div class="fok"><b>Thank you</b><span id="bkOk">We have received your request and will confirm the slot by email.</span></div>
     </form>
@@ -545,7 +545,7 @@ form.sent .fok{display:block}
     ok.textContent='We have received your request for '+DAYS[v('bk-day')]+' at '+v('bk-time')+'. We will confirm the slot by email to '+v('bk-mail')+'.';
     var done=function(){f.classList.add('sent');};
     var fail=function(){btn.disabled=false;
-      location.href='mailto:marinecookers@gmail.com?subject='+encodeURIComponent('Meeting request METSTRADE 2026')+'&body='+encodeURIComponent(txt);};
+      location.href='mailto:info@marinecookers.com?subject='+encodeURIComponent('Meeting request METSTRADE 2026')+'&body='+encodeURIComponent(txt);};
     try{fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},
       body:new URLSearchParams(new FormData(f)).toString()}).then(function(r){r.ok?done():fail();}).catch(fail);}
     catch(x){fail();}
